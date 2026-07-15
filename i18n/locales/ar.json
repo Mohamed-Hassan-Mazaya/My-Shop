@@ -1,0 +1,84 @@
+{
+  "home": "الرئيسية",
+  "about": "من نحن",
+  "contact": "اتصل بنا",
+  "SearchPlaceholder": "ابحث عن ما تريد ... ؟",
+  "searchResults": "نتائج البحث ل",
+  "noResults": "لا يوجد نتائج !",
+
+  "heroSlider": {
+    "sliderTitle_1": "مرحبًا بكم في متجرنا",
+    "sliderTitle_2": "أفضل العروض بانتظارك"
+  },
+  "appFeatures": {
+    "freeReturns": {
+      "title": "إرجاع مجاني",
+      "description": "الإرجاع مجاني خلال 30 يومًا"
+    },
+    "fastShipping": {
+      "title": " شحن سريع",
+      "description": "نوصّل طلباتك خلال 48 ساعة"
+    },
+    "securePayment": {
+      "title": "دفع آمن",
+      "description": "100% دفع آمن"
+    }
+  },
+  "discount": "خصم",
+  "addToCart": "اضافة إلى السلة",
+  "success": "نجاح !",
+  "messages": {
+    "added_to_cart": "تمت إضافة المنتج إلى السلة بنجاح",
+    "cart_quantity_updated": "تم تحديث كمية المنتج في السلة بنجاح",
+    "order_success": "تم إنهاء طلبك بنجاح"
+  },
+  "specialTitle": " العروض المميزة",
+  "latestTitle": "احدث المنتجات",
+  "viewMore": "عرض المزيد",
+  "loading": "جاري التحميل...",
+  "Laptops": "لاب توب",
+  "Smartphones": "هواتف ذكية",
+  "Tablets": "تابلت",
+  "Mobile Accessories": "اكسسوارات الموبايل",
+  "Mens Watches": "ساعات رجالية",
+  "brand": "العلامة التجارية",
+  "availability": "التوفر",
+  "stock": "المخزون",
+  "inStock": "متوفر",
+  "outOfStock": "غير متوفر",
+  "quantity": "الكمية",
+  "description": "الوصف",
+  "reviews": "التقييمات",
+  "subtotal": "الاجمالي",
+  "total": "الإجمالي النهائي ",
+  "emptyCart": "السلة فارغة",
+  "viewCart": "عرض السلة",
+  "checkout": "إنهاء الطلب",
+  "orderSuccess": "نجاح الطلب",
+  "order_success_message": "تم إنهاء طلبك بنجاح",
+  "cart": "السلة",
+  "cartSummary": "ملخص الطلب",
+  "shopNow": "تسوق الان",
+  "first_name": "الاسم الاول",
+  "last_name": "الاسم الأخير",
+  "email": "البريد الالكتروني",
+  "phone": "رقم الجوال",
+  "address": "العنوان",
+  "city": "المدينة",
+  "select_country": "اختر الدولة",
+  "select_city": "اختر المدينة",
+  "country": "الدولة",
+  "errors": {
+    "first_name": "الاسم الاول يجب ان يكون على الاقل 3 حروف",
+    "last_name": "الاسم الاخير يجب ان يكون على الاقل 3 حروف",
+    "email_invalid": "البريد الإلكتروني غير صالح",
+    "phone_min": "رقم الهاتف يجب ان يكون على الاقل 9 رقم",
+    "phone_invalid": "رقم الهاتف غير صحيح",
+    "address": "من فضلك ادخل العنوان",
+    "country": "من فضلك اختر الدولة",
+    "city": "من فضلك اختر المدينة"
+  },
+  "next": "التالي",
+  "previous": "السابق",
+  "copyright": "جميع الحقوق محفوظة"
+}

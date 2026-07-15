@@ -1,0 +1,20 @@
+<svg viewBox="0 0 300 120" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background circle -->
+  <circle cx="60" cy="60" r="45" fill="#006b84" opacity="0.1"/>
+  
+  <!-- Shopping bag icon -->
+  <path d="M 40 45 L 40 85 C 40 88 42 90 45 90 L 75 90 C 78 90 80 88 80 85 L 80 45 Z" 
+        fill="none" stroke="#006b84" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M 48 45 L 48 40 C 48 35 52 31 57 31 L 63 31 C 68 31 72 35 72 40 L 72 45" 
+        fill="none" stroke="#006b84" stroke-width="3" stroke-linecap="round"/>
+  
+  <!-- Text -->
+  <text x="110" y="62" font-family="Arial, sans-serif" font-size="36" font-weight="bold" fill="#006b84">
+    My Shop
+  </text>
+  
+  <!-- Tagline -->
+  <text x="110" y="82" font-family="Arial, sans-serif" font-size="12" fill="#006b84" opacity="0.7">
+    Your Shopping Destination
+  </text>
+</svg>

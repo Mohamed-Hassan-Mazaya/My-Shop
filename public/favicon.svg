@@ -1,0 +1,10 @@
+<svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="64" height="64" fill="#006b84" rx="12"/>
+  
+  <!-- Shopping bag icon in white -->
+  <path d="M 20 24 L 20 50 C 20 52 21 53 23 53 L 41 53 C 43 53 44 52 44 50 L 44 24 Z" 
+        fill="none" stroke="white" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M 26 24 L 26 20 C 26 16.5 28.5 14 32 14 C 35.5 14 38 16.5 38 20 L 38 24" 
+        fill="none" stroke="white" stroke-width="3" stroke-linecap="round"/>
+</svg>

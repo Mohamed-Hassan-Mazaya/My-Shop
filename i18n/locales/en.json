@@ -1,0 +1,83 @@
+{
+  "home": "Home",
+  "about": "About",
+  "contact": "Contact",
+  "SearchPlaceholder": "Search about what you need ... ?",
+  "searchResults": "Search results for",
+  "noResults": "No results found !",
+  "heroSlider": {
+    "sliderTitle_1": "Welcome to Our Shop",
+    "sliderTitle_2": "Best Deals Await"
+  },
+  "appFeatures": {
+    "freeReturns": {
+      "title": "Free Returns",
+      "description": "Returns are free within 30 days"
+    },
+    "fastShipping": {
+      "title": "Fast Shipping",
+      "description": "We deliver your orders within 48 hours"
+    },
+    "securePayment": {
+      "title": "Secure Payment",
+      "description": "100% secure payment"
+    }
+  },
+  "discount": "Sale",
+  "addToCart": "Add to Cart",
+  "success": "Success !",
+  "messages": {
+    "added_to_cart": "Product added to cart successfully",
+    "cart_quantity_updated": "Cart quantity updated",
+    "order_success": "Your order has been placed successfully"
+  },
+  "specialTitle": "Specials",
+  "latestTitle": "Latest",
+  "viewMore": "View More",
+  "loading": "Loading...",
+  "Laptops": "Laptops",
+  "Smartphones": "Smartphones",
+  "Tablets": "Tablets",
+  "Mobile Accessories": "Mobile Accessories",
+  "Mens Watches": "Mens Watches",
+  "brand": "Brand",
+  "availability": "Availability",
+  "stock": "Stock",
+  "inStock": "In Stock",
+  "outOfStock": "Out of Stock",
+  "quantity": "Quantity",
+  "description": "Description",
+  "reviews": "Reviews",
+  "subtotal": "Subtotal",
+  "total": "Total ",
+  "emptyCart": "empty cart",
+  "viewCart": "View Cart",
+  "checkout": "Checkout",
+  "orderSuccess": "Order Success",
+  "order_success_message": "Your order has been placed successfully",
+  "cart": "Cart",
+  "cartSummary": "Order Summary",
+  "shopNow": "Shop Now",
+  "first_name": "First Name",
+  "last_name": "Last Name",
+  "email": "Email",
+  "phone": "Phone",
+  "address": "Address",
+  "city": "City",
+  "select_country": "Select Country",
+  "select_city": "Select City",
+  "country": "Country",
+  "errors": {
+    "first_name": "First name should at least 3 characters",
+    "last_name": "Last name should at least 3 characters",
+    "email_invalid": "Email is invalid",
+    "phone_min": "Phone should at least 9 characters",
+    "phone_invalid": "Phone is invalid",
+    "address": "Please enter an address",
+    "country": "Please select a country",
+    "city": "Please select a city"
+  },
+  "next": "Next",
+  "previous": "Prev",
+  "copyright": "All rights reserved"
+}
